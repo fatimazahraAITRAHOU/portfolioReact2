@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/portfolioReact/static/css/main.44d3538c.css",
+    "main.js": "/portfolioReact/static/js/main.08fd98e2.js",
+    "static/media/site web1.png": "/portfolioReact/static/media/site web1.ac494bfc5a935a76099e.png",
+    "static/media/site web3.png": "/portfolioReact/static/media/site web3.ab1a7d3b60825f74bfa4.png",
+    "static/media/site web4.png": "/portfolioReact/static/media/site web4.9c7bbc6cf98ccf5f7c2e.png",
+    "static/media/site web2.png": "/portfolioReact/static/media/site web2.28cac7068a5173160b60.png",
+    "static/media/PhotoProfile.jfif": "/portfolioReact/static/media/PhotoProfile.1d081bfd0ec854ad2ced.jfif",
+    "static/media/office work.jpg": "/portfolioReact/static/media/office work.9dd0097f548f4bb24d25.jpg",
+    "static/media/téléchargement.jpg": "/portfolioReact/static/media/téléchargement.5b5b4a30ba2b9f9c6d02.jpg",
+    "static/media/téléchargement (2).jpg": "/portfolioReact/static/media/téléchargement (2).a25674138e2cca6797ee.jpg",
+    "static/media/atom.png": "/portfolioReact/static/media/atom.0ff96d72ec7ba8b65248.png",
+    "static/media/php.png": "/portfolioReact/static/media/php.4990580e9b615aeebb1f.png",
+    "static/media/mysql.png": "/portfolioReact/static/media/mysql.4610cbabbff468ff8ae3.png",
+    "static/media/LOGO.png": "/portfolioReact/static/media/LOGO.2dce2ff16a271841a0b3.png",
+    "static/media/media.png": "/portfolioReact/static/media/media.38d5273743dd12244181.png",
+    "static/media/css-3.png": "/portfolioReact/static/media/css-3.463e319bad8e0edf1ef7.png",
+    "static/media/js.png": "/portfolioReact/static/media/js.3dfb665e058d08c99f28.png",
+    "index.html": "/portfolioReact/index.html",
+    "main.44d3538c.css.map": "/portfolioReact/static/css/main.44d3538c.css.map",
+    "main.08fd98e2.js.map": "/portfolioReact/static/js/main.08fd98e2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.44d3538c.css",
+    "static/js/main.08fd98e2.js"
+  ]
+}
